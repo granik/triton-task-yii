@@ -1,4 +1,4 @@
-# My Freelance Project 2019: Internal Event Platform
+## Internal Event Platform "Triton-Task" (2019)
 
 This is a freelance project by [Nikolay Grachev](https://github.com/granik), developed in 2019–2020.  
 It is an internal web platform built for a medical congress operator company.  
@@ -24,17 +24,16 @@ The web-interface is in Russian, as it was developed for russian end-users.
 Just run `docker compose up -d` in your terminal and then `composer install`.
 
 App will be available at ``http://localhost:8090/``   
-PhpMyAdmin: ``http://localhost:8091/``
+PhpMyAdmin at: ``http://localhost:8091/``
 
 
 ---
 
 ## Tech Stack
-
-- **Frontend:** HTML, CSS, jQuery
-- **Backend:** PHP with Yii Framework
+- **Backend:** PHP 7.1, Yii
+- **Frontend:** HTML, CSS, Twitter Bootstrap, Responsive Layout
 - **Database:** MySQL
-- **Deployment:** On-premises intranet hosting (Linux server)
+- **Deployment:** On-premises intranet hosting (Apache server)
 
 ---
 
